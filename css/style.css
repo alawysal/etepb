@@ -80,6 +80,32 @@ body {
     overflow-x: hidden;
 }
 
+/* Mostra foco de teclado de forma consistente */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -48px;
+    left: 1rem;
+    background-color: var(--gray-900);
+    color: var(--white);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    z-index: 2000;
+    font-weight: 600;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
 /* === Container === */
 .container {
     max-width: 1200px;
@@ -1417,5 +1443,17 @@ section {
     .btn-lg {
         padding: 0.875rem 1.5rem;
         font-size: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
     }
 }

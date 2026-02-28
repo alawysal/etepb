@@ -16,9 +16,10 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
     <!-- Header -->
     <header class="header" id="header">
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Navegação principal">
             <div class="container">
                 <div class="nav-wrapper">
                     <div class="logo">
@@ -37,7 +38,7 @@
                         <li><a href="#enrollment" class="btn btn-primary nav-btn">Inscreva-se</a></li>
                     </ul>
                     
-                    <button class="hamburger" id="hamburger">
+                    <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-controls="navMenu" aria-expanded="false">
                         <span></span>
                         <span></span>
                         <span></span>
@@ -47,6 +48,7 @@
         </nav>
     </header>
 
+    <main id="main-content">
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-overlay"></div>
@@ -488,7 +490,7 @@
             <div class="testimonials-slider">
                 <div class="testimonial-card">
                     <div class="testimonial-header">
-                        <img src="https://ui-avatars.com/api/?name=Maria+Silva&background=2563eb&color=fff&size=80" alt="Maria Silva" class="testimonial-avatar">
+                        <img loading="lazy" decoding="async" src="https://ui-avatars.com/api/?name=Maria+Silva&background=2563eb&color=fff&size=80" alt="Maria Silva" class="testimonial-avatar">
                         <div class="testimonial-info">
                             <h4>Maria Silva</h4>
                             <p>Técnico em Enfermagem - Turma 2024</p>
@@ -506,7 +508,7 @@
                 
                 <div class="testimonial-card">
                     <div class="testimonial-header">
-                        <img src="https://ui-avatars.com/api/?name=João+Santos&background=2563eb&color=fff&size=80" alt="João Santos" class="testimonial-avatar">
+                        <img loading="lazy" decoding="async" src="https://ui-avatars.com/api/?name=João+Santos&background=2563eb&color=fff&size=80" alt="João Santos" class="testimonial-avatar">
                         <div class="testimonial-info">
                             <h4>João Santos</h4>
                             <p>Técnico em Informática - Turma 2023</p>
@@ -524,7 +526,7 @@
                 
                 <div class="testimonial-card">
                     <div class="testimonial-header">
-                        <img src="https://ui-avatars.com/api/?name=Ana+Costa&background=2563eb&color=fff&size=80" alt="Ana Costa" class="testimonial-avatar">
+                        <img loading="lazy" decoding="async" src="https://ui-avatars.com/api/?name=Ana+Costa&background=2563eb&color=fff&size=80" alt="Ana Costa" class="testimonial-avatar">
                         <div class="testimonial-info">
                             <h4>Ana Costa</h4>
                             <p>Técnico em Logística - Turma 2025</p>
@@ -542,7 +544,7 @@
                 
                 <div class="testimonial-card">
                     <div class="testimonial-header">
-                        <img src="https://ui-avatars.com/api/?name=Pedro+Oliveira&background=2563eb&color=fff&size=80" alt="Pedro Oliveira" class="testimonial-avatar">
+                        <img loading="lazy" decoding="async" src="https://ui-avatars.com/api/?name=Pedro+Oliveira&background=2563eb&color=fff&size=80" alt="Pedro Oliveira" class="testimonial-avatar">
                         <div class="testimonial-info">
                             <h4>Pedro Oliveira</h4>
                             <p>Técnico em Mecânica - Turma 2024</p>
@@ -571,7 +573,7 @@
             
             <div class="gallery-grid">
                 <div class="gallery-item" data-category="laboratorios">
-                    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=400&fit=crop" alt="Laboratório de Informática">
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=400&fit=crop" alt="Laboratório de Informática">
                     <div class="gallery-overlay">
                         <h4>Laboratório de Informática</h4>
                         <p>Equipamentos de última geração</p>
@@ -579,7 +581,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="laboratorios">
-                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&h=400&fit=crop" alt="Laboratório de Enfermagem">
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&h=400&fit=crop" alt="Laboratório de Enfermagem">
                     <div class="gallery-overlay">
                         <h4>Laboratório de Enfermagem</h4>
                         <p>Simulação realística de procedimentos</p>
@@ -587,7 +589,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="laboratorios">
-                    <img src="https://images.unsplash.com/photo-1581093458791-9f3c3250a8e0?w=600&h=400&fit=crop" alt="Laboratório de Mecânica">
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1581093458791-9f3c3250a8e0?w=600&h=400&fit=crop" alt="Laboratório de Mecânica">
                     <div class="gallery-overlay">
                         <h4>Oficina de Mecânica</h4>
                         <p>Prática em ambientes reais</p>
@@ -595,7 +597,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="salas">
-                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&h=400&fit=crop" alt="Sala de Aula">
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&h=400&fit=crop" alt="Sala de Aula">
                     <div class="gallery-overlay">
                         <h4>Salas de Aula</h4>
                         <p>Ambiente moderno e climatizado</p>
@@ -603,7 +605,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="biblioteca">
-                    <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600&h=400&fit=crop" alt="Biblioteca">
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600&h=400&fit=crop" alt="Biblioteca">
                     <div class="gallery-overlay">
                         <h4>Biblioteca</h4>
                         <p>Acervo completo e atualizado</p>
@@ -611,7 +613,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="areas-comuns">
-                    <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=400&fit=crop" alt="Área de Convivência">
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=400&fit=crop" alt="Área de Convivência">
                     <div class="gallery-overlay">
                         <h4>Área de Convivência</h4>
                         <p>Espaço para networking</p>
@@ -632,7 +634,7 @@
             <div class="news-grid">
                 <article class="news-card">
                     <div class="news-image">
-                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500&h=300&fit=crop" alt="Inscrições Abertas">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500&h=300&fit=crop" alt="Inscrições Abertas">
                         <span class="news-badge">Inscrições</span>
                     </div>
                     <div class="news-content">
@@ -645,7 +647,7 @@
                 
                 <article class="news-card">
                     <div class="news-image">
-                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop" alt="Feira de Profissões">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop" alt="Feira de Profissões">
                         <span class="news-badge">Eventos</span>
                     </div>
                     <div class="news-content">
@@ -658,7 +660,7 @@
                 
                 <article class="news-card">
                     <div class="news-image">
-                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500&h=300&fit=crop" alt="Parceria Empresarial">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500&h=300&fit=crop" alt="Parceria Empresarial">
                         <span class="news-badge">Parcerias</span>
                     </div>
                     <div class="news-content">
@@ -671,7 +673,7 @@
                 
                 <article class="news-card">
                     <div class="news-image">
-                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=500&h=300&fit=crop" alt="Novos Laboratórios">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=500&h=300&fit=crop" alt="Novos Laboratórios">
                         <span class="news-badge">Infraestrutura</span>
                     </div>
                     <div class="news-content">
@@ -711,7 +713,7 @@
                         </div>
                         <div>
                             <h4>Telefone</h4>
-                            <p>(11) 3456-7890<br>(11) 98765-4321 (WhatsApp)</p>
+                            <p>+245955275812<br>+245955275812 (WhatsApp)</p>
                         </div>
                     </div>
                     
@@ -738,11 +740,11 @@
                     <div class="social-links">
                         <h4>Siga-nos nas Redes Sociais</h4>
                         <div class="social-icons">
-                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="https://wa.me/5511987654321" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://wa.me/245955275812" class="social-icon whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                         </div>
                     </div>
                 </div>
@@ -752,24 +754,24 @@
                         <h3>Envie sua Mensagem</h3>
                         
                         <div class="form-group">
-                            <input type="text" name="contact_name" placeholder="Seu Nome" required>
+                            <input type="text" name="contact_name" placeholder="Seu Nome" autocomplete="name" aria-label="Seu nome" required>
                         </div>
                         
                         <div class="form-row">
                             <div class="form-group">
-                                <input type="email" name="contact_email" placeholder="Seu E-mail" required>
+                                <input type="email" name="contact_email" placeholder="Seu E-mail" autocomplete="email" aria-label="Seu e-mail" required>
                             </div>
                             <div class="form-group">
-                                <input type="tel" name="contact_phone" placeholder="Seu Telefone" required>
+                                <input type="tel" name="contact_phone" placeholder="Seu Telefone" autocomplete="tel" aria-label="Seu telefone" required>
                             </div>
                         </div>
                         
                         <div class="form-group">
-                            <input type="text" name="subject" placeholder="Assunto" required>
+                            <input type="text" name="subject" placeholder="Assunto" aria-label="Assunto da mensagem" required>
                         </div>
                         
                         <div class="form-group">
-                            <textarea name="contact_message" rows="6" placeholder="Sua Mensagem" required></textarea>
+                            <textarea name="contact_message" rows="6" placeholder="Sua Mensagem" aria-label="Sua mensagem" required></textarea>
                         </div>
                         
                         <button type="submit" class="btn btn-primary btn-block">
@@ -780,13 +782,14 @@
             </div>
             
             <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1976233283836!2d-46.65416908538756!3d-23.56168098468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sSão%20Paulo%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1644599999999!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1976233283836!2d-46.65416908538756!3d-23.56168098468!2m3!1f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sSão%20Paulo%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1644599999999!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de localização da ETEPB"></iframe>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- WhatsApp Float Button -->
-    <a href="https://wa.me/5511987654321?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20cursos%20da%20ETEPB." class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+    <a href="https://wa.me/245955275812?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20cursos%20da%20ETEPB." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 

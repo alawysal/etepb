@@ -1,0 +1,479 @@
+{
+  "site": {
+    "brandName": "ETEPB",
+    "title": "ETEPB - Escola Técnica e de Educação Profissional",
+    "description": "ETEPB - Escola Técnica e de Educação Profissional. Cursos técnicos e profissionalizantes com alta empregabilidade em Tecnologia, Saúde, Gestão e Indústria."
+  },
+  "nav": {
+    "items": [
+      { "label": "Início", "href": "#home", "type": "link" },
+      { "label": "Sobre Nós", "href": "#about", "type": "link" },
+      { "label": "Cursos", "href": "#courses", "type": "link" },
+      { "label": "Depoimentos", "href": "#testimonials", "type": "link" },
+      { "label": "Galeria", "href": "#gallery", "type": "link" },
+      { "label": "Notícias", "href": "#news", "type": "link" },
+      { "label": "Contato", "href": "#contact", "type": "link" },
+      { "label": "Inscreva-se", "href": "#enrollment", "type": "button" }
+    ]
+  },
+  "hero": {
+    "title": "Transforme Seu Futuro Profissional",
+    "subtitle": "Formação técnica de excelência com alta taxa de empregabilidade. Prepare-se para o mercado de trabalho com a ETEPB.",
+    "buttons": [
+      { "label": "Inscreva-se Agora", "href": "#enrollment", "icon": "fas fa-user-plus", "variant": "primary" },
+      { "label": "Conheça Nossos Cursos", "href": "#courses", "icon": "fas fa-book", "variant": "secondary" }
+    ],
+    "stats": [
+      { "icon": "fas fa-users", "number": "15.000+", "label": "Alunos Formados" },
+      { "icon": "fas fa-certificate", "number": "50+", "label": "Cursos Oferecidos" },
+      { "icon": "fas fa-briefcase", "number": "92%", "label": "Taxa de Empregabilidade" }
+    ]
+  },
+  "about": {
+    "title": "Sobre a ETEPB",
+    "subtitle": "Excelência em Formação Profissional desde 1995",
+    "blocks": [
+      {
+        "title": "Nossa História",
+        "text": "Fundada em 1995, a ETEPB é uma referência em educação técnica e profissional no Brasil. Com mais de 25 anos de experiência, formamos profissionais qualificados e prontos para os desafios do mercado de trabalho."
+      },
+      {
+        "title": "Missão",
+        "text": "Promover educação profissional de qualidade, desenvolvendo competências técnicas e comportamentais que preparem nossos alunos para uma carreira de sucesso."
+      }
+    ],
+    "valuesTitle": "Valores",
+    "values": [
+      "Excelência em Educação",
+      "Compromisso com o Aluno",
+      "Inovação e Tecnologia",
+      "Ética e Responsabilidade Social",
+      "Empregabilidade Garantida"
+    ],
+    "features": [
+      {
+        "icon": "fas fa-chalkboard-teacher",
+        "title": "Professores Especializados",
+        "text": "Corpo docente qualificado com experiência de mercado"
+      },
+      {
+        "icon": "fas fa-laptop-code",
+        "title": "Infraestrutura Moderna",
+        "text": "Laboratórios equipados com tecnologia de ponta"
+      },
+      {
+        "icon": "fas fa-hands-helping",
+        "title": "Parcerias Empresariais",
+        "text": "Convênios com empresas para estágios e contratação"
+      },
+      {
+        "icon": "fas fa-award",
+        "title": "Certificação Reconhecida",
+        "text": "Dupla certificação escolar e profissional (MEC)"
+      }
+    ]
+  },
+  "courses": {
+    "title": "Nossos Cursos",
+    "subtitle": "Formação técnica em áreas estratégicas do mercado",
+    "filters": [
+      { "label": "Todos os Cursos", "value": "all" },
+      { "label": "Tecnologia", "value": "tecnologia" },
+      { "label": "Saúde", "value": "saude" },
+      { "label": "Gestão", "value": "gestao" },
+      { "label": "Indústria", "value": "industria" }
+    ],
+    "items": [
+      {
+        "category": "tecnologia",
+        "icon": "fas fa-code",
+        "title": "Técnico em Informática",
+        "description": "Programação, redes, suporte técnico e desenvolvimento de sistemas.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "2 anos" },
+          { "icon": "fas fa-signal", "text": "96% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "tecnologia",
+        "icon": "fas fa-robot",
+        "title": "Técnico em Mecatrônica",
+        "description": "Automação industrial, robótica e sistemas integrados.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "2 anos" },
+          { "icon": "fas fa-signal", "text": "94% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "tecnologia",
+        "icon": "fas fa-database",
+        "title": "Análise e Desenvolvimento",
+        "description": "Desenvolvimento web, mobile, banco de dados e análise de sistemas.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "1.5 anos" },
+          { "icon": "fas fa-signal", "text": "98% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "saude",
+        "icon": "fas fa-heartbeat",
+        "title": "Técnico em Enfermagem",
+        "description": "Assistência hospitalar, primeiros socorros e cuidados de enfermagem.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "2 anos" },
+          { "icon": "fas fa-signal", "text": "95% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC + COREN" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "saude",
+        "icon": "fas fa-vial",
+        "title": "Técnico em Análises Clínicas",
+        "description": "Exames laboratoriais, bioquímica e análises clínicas.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "2 anos" },
+          { "icon": "fas fa-signal", "text": "92% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "saude",
+        "icon": "fas fa-pills",
+        "title": "Técnico em Farmácia",
+        "description": "Manipulação, dispensação e controle de medicamentos.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "1.5 anos" },
+          { "icon": "fas fa-signal", "text": "90% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "gestao",
+        "icon": "fas fa-chart-line",
+        "title": "Técnico em Administração",
+        "description": "Gestão empresarial, recursos humanos e processos administrativos.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "1.5 anos" },
+          { "icon": "fas fa-signal", "text": "88% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "gestao",
+        "icon": "fas fa-truck",
+        "title": "Técnico em Logística",
+        "description": "Gestão de estoque, transporte e cadeia de suprimentos.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "1.5 anos" },
+          { "icon": "fas fa-signal", "text": "91% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "gestao",
+        "icon": "fas fa-calculator",
+        "title": "Técnico em Contabilidade",
+        "description": "Escrituração fiscal, contábil e gestão financeira.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "2 anos" },
+          { "icon": "fas fa-signal", "text": "87% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC + CRC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "industria",
+        "icon": "fas fa-cogs",
+        "title": "Técnico em Mecânica",
+        "description": "Manutenção, projetos mecânicos e processos industriais.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "2 anos" },
+          { "icon": "fas fa-signal", "text": "97% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "industria",
+        "icon": "fas fa-bolt",
+        "title": "Técnico em Eletrotécnica",
+        "description": "Instalações elétricas, energia e sistemas de potência.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "2 anos" },
+          { "icon": "fas fa-signal", "text": "93% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      },
+      {
+        "category": "industria",
+        "icon": "fas fa-hard-hat",
+        "title": "Técnico em Segurança do Trabalho",
+        "description": "Prevenção de acidentes, normas regulamentadoras e saúde ocupacional.",
+        "info": [
+          { "icon": "fas fa-clock", "text": "1.5 anos" },
+          { "icon": "fas fa-signal", "text": "90% empregabilidade" },
+          { "icon": "fas fa-certificate", "text": "Certificado MEC" }
+        ],
+        "buttonText": "Saiba Mais",
+        "buttonHref": "#enrollment"
+      }
+    ]
+  },
+  "enrollment": {
+    "title": "Inscrições Abertas 2026/2027",
+    "subtitle": "Garanta sua vaga na ETEPB e transforme seu futuro profissional!",
+    "benefits": [
+      "Matrícula facilitada com documentos digitais",
+      "Bolsas de estudo disponíveis",
+      "Parcelamento em até 2x",
+      "Material didático incluso",
+      "Estágio garantido em empresas parceiras"
+    ],
+    "processTitle": "Como se Inscrever",
+    "steps": [
+      "Preencha o formulário online",
+      "Envie documentos digitalizados",
+      "Aguarde confirmação por e-mail",
+      "Efetue o pagamento da matrícula"
+    ],
+    "formTitle": "Pré-Inscrição Online",
+    "formNote": "* Campos obrigatórios. Suas informações estão seguras conosco.",
+    "coursePlaceholder": "Selecione um curso",
+    "courseOptions": [
+      "Técnico em Informática",
+      "Técnico em Mecatrônica",
+      "Análise e Desenvolvimento",
+      "Técnico em Enfermagem",
+      "Técnico em Análises Clínicas",
+      "Técnico em Farmácia",
+      "Técnico em Administração",
+      "Técnico em Logística",
+      "Técnico em Contabilidade",
+      "Técnico em Mecânica",
+      "Técnico em Eletrotécnica",
+      "Técnico em Segurança do Trabalho"
+    ],
+    "shiftPlaceholder": "Selecione um turno",
+    "shiftOptions": ["Manhã", "Tarde", "Noite"]
+  },
+  "testimonials": {
+    "title": "O Que Nossos Alunos Dizem",
+    "subtitle": "Histórias de sucesso de quem passou pela ETEPB",
+    "items": [
+      {
+        "name": "Maria Silva",
+        "course": "Técnico em Enfermagem - Turma 2024",
+        "image": "https://ui-avatars.com/api/?name=Maria+Silva&background=2563eb&color=fff&size=80",
+        "rating": 5,
+        "text": "A ETEPB mudou minha vida! Consegui emprego antes mesmo de me formar. Os professores são excelentes e o ensino é muito prático. Recomendo para todos que querem uma formação profissional de qualidade."
+      },
+      {
+        "name": "João Santos",
+        "course": "Técnico em Informática - Turma 2023",
+        "image": "https://ui-avatars.com/api/?name=João+Santos&background=2563eb&color=fff&size=80",
+        "rating": 5,
+        "text": "Infraestrutura de primeira! Laboratórios equipados com tudo que é necessário. Além disso, a escola tem parcerias com grandes empresas, o que facilita muito na hora de conseguir estágio e emprego."
+      },
+      {
+        "name": "Ana Costa",
+        "course": "Técnico em Logística - Turma 2025",
+        "image": "https://ui-avatars.com/api/?name=Ana+Costa&background=2563eb&color=fff&size=80",
+        "rating": 5,
+        "text": "Melhor decisão que tomei! O curso é super completo e voltado para o mercado. Hoje trabalho em uma multinacional e devo muito à formação que recebi na ETEPB."
+      },
+      {
+        "name": "Pedro Oliveira",
+        "course": "Técnico em Mecânica - Turma 2024",
+        "image": "https://ui-avatars.com/api/?name=Pedro+Oliveira&background=2563eb&color=fff&size=80",
+        "rating": 5,
+        "text": "Professores experientes e que realmente se importam com o aprendizado dos alunos. Saí da escola preparado para o mercado de trabalho. Valeu muito a pena!"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Nossas Instalações",
+    "subtitle": "Conheça nossa infraestrutura moderna e completa",
+    "items": [
+      {
+        "category": "laboratorios",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=400&fit=crop",
+        "alt": "Laboratório de Informática",
+        "title": "Laboratório de Informática",
+        "text": "Equipamentos de última geração"
+      },
+      {
+        "category": "laboratorios",
+        "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&h=400&fit=crop",
+        "alt": "Laboratório de Enfermagem",
+        "title": "Laboratório de Enfermagem",
+        "text": "Simulação realística de procedimentos"
+      },
+      {
+        "category": "laboratorios",
+        "image": "https://images.unsplash.com/photo-1581093458791-9f3c3250a8e0?w=600&h=400&fit=crop",
+        "alt": "Laboratório de Mecânica",
+        "title": "Oficina de Mecânica",
+        "text": "Prática em ambientes reais"
+      },
+      {
+        "category": "salas",
+        "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&h=400&fit=crop",
+        "alt": "Sala de Aula",
+        "title": "Salas de Aula",
+        "text": "Ambiente moderno e climatizado"
+      },
+      {
+        "category": "biblioteca",
+        "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600&h=400&fit=crop",
+        "alt": "Biblioteca",
+        "title": "Biblioteca",
+        "text": "Acervo completo e atualizado"
+      },
+      {
+        "category": "areas-comuns",
+        "image": "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=400&fit=crop",
+        "alt": "Área de Convivência",
+        "title": "Área de Convivência",
+        "text": "Espaço para networking"
+      }
+    ]
+  },
+  "news": {
+    "title": "Notícias e Eventos",
+    "subtitle": "Fique por dentro do que acontece na ETEPB",
+    "items": [
+      {
+        "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500&h=300&fit=crop",
+        "alt": "Inscrições Abertas",
+        "badge": "Inscrições",
+        "date": "10 de Fevereiro, 2026",
+        "title": "Inscrições Abertas para 2026/2027",
+        "text": "As inscrições para o ano letivo 2026/2027 já estão abertas! Garanta sua vaga em um dos nossos cursos técnicos e transforme seu futuro profissional.",
+        "link": "#enrollment",
+        "linkText": "Leia mais"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop",
+        "alt": "Feira de Profissões",
+        "badge": "Eventos",
+        "date": "05 de Fevereiro, 2026",
+        "title": "Feira de Profissões 2026",
+        "text": "Participe da nossa Feira de Profissões no dia 28 de fevereiro! Conheça todos os cursos, converse com professores e ex-alunos, e tire todas as suas dúvidas.",
+        "link": "#contact",
+        "linkText": "Leia mais"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500&h=300&fit=crop",
+        "alt": "Parceria Empresarial",
+        "badge": "Parcerias",
+        "date": "28 de Janeiro, 2026",
+        "title": "Nova Parceria com Grandes Empresas",
+        "text": "A ETEPB fechou parceria com 15 novas empresas para estágios e contratação de nossos alunos. Isso aumenta ainda mais a taxa de empregabilidade!",
+        "link": "#contact",
+        "linkText": "Leia mais"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=500&h=300&fit=crop",
+        "alt": "Novos Laboratórios",
+        "badge": "Infraestrutura",
+        "date": "15 de Janeiro, 2026",
+        "title": "Inauguração de Novos Laboratórios",
+        "text": "Investimos mais de R$ 2 milhões em novos laboratórios de Informática, Mecatrônica e Análises Clínicas, equipados com tecnologia de ponta.",
+        "link": "#gallery",
+        "linkText": "Leia mais"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "subtitle": "Estamos prontos para tirar suas dúvidas",
+    "formTitle": "Envie sua Mensagem",
+    "items": [
+      {
+        "icon": "fas fa-map-marker-alt",
+        "title": "Endereço",
+        "lines": ["Av. Educação Profissional, 1500", "Centro - São Paulo, SP", "CEP: 01234-567"]
+      },
+      {
+        "icon": "fas fa-phone",
+        "title": "Telefone",
+        "lines": ["+245955275812", "+245955275812 (WhatsApp)"]
+      },
+      {
+        "icon": "fas fa-envelope",
+        "title": "E-mail",
+        "lines": ["contato@etepb.edu.br", "matriculas@etepb.edu.br"]
+      },
+      {
+        "icon": "fas fa-clock",
+        "title": "Horário de Atendimento",
+        "lines": ["Segunda a Sexta: 8h às 20h", "Sábados: 8h às 12h"]
+      }
+    ],
+    "socialTitle": "Siga-nos nas Redes Sociais",
+    "socialLinks": [
+      { "label": "Facebook", "href": "#", "icon": "fab fa-facebook-f" },
+      { "label": "Instagram", "href": "#", "icon": "fab fa-instagram" },
+      { "label": "YouTube", "href": "#", "icon": "fab fa-youtube" },
+      { "label": "LinkedIn", "href": "#", "icon": "fab fa-linkedin-in" },
+      { "label": "WhatsApp", "href": "https://wa.me/245955275812", "icon": "fab fa-whatsapp", "className": "whatsapp" }
+    ],
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1976233283836!2d-46.65416908538756!3d-23.56168098468!2m3!1f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sS%C3%A3o%20Paulo%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1644599999999!5m2!1spt-BR!2sbr",
+    "whatsappFloatUrl": "https://wa.me/245955275812?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20cursos%20da%20ETEPB."
+  },
+  "footer": {
+    "description": "Escola Técnica e de Educação Profissional comprometida em formar profissionais qualificados para o mercado de trabalho.",
+    "socialLinks": [
+      { "label": "Facebook", "href": "#", "icon": "fab fa-facebook-f" },
+      { "label": "Instagram", "href": "#", "icon": "fab fa-instagram" },
+      { "label": "YouTube", "href": "#", "icon": "fab fa-youtube" },
+      { "label": "LinkedIn", "href": "#", "icon": "fab fa-linkedin-in" }
+    ],
+    "quickLinks": [
+      { "label": "Sobre Nós", "href": "#about" },
+      { "label": "Cursos", "href": "#courses" },
+      { "label": "Inscrições", "href": "#enrollment" },
+      { "label": "Depoimentos", "href": "#testimonials" },
+      { "label": "Notícias", "href": "#news" }
+    ],
+    "featuredCourses": [
+      { "label": "Técnico em Informática", "href": "#courses" },
+      { "label": "Técnico em Enfermagem", "href": "#courses" },
+      { "label": "Técnico em Mecânica", "href": "#courses" },
+      { "label": "Técnico em Administração", "href": "#courses" },
+      { "label": "Técnico em Logística", "href": "#courses" }
+    ],
+    "newsletterTitle": "Newsletter",
+    "newsletterText": "Receba novidades sobre cursos, inscrições e eventos!",
+    "newsletterPlaceholder": "Seu e-mail",
+    "copyright": "© 2026 ETEPB - Escola Técnica e de Educação Profissional. Todos os direitos reservados.",
+    "bottomLinks": [
+      { "label": "Política de Privacidade", "href": "#" },
+      { "label": "Termos de Uso", "href": "#" },
+      { "label": "FAQ", "href": "#" }
+    ]
+  }
+}
